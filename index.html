@@ -13,7 +13,7 @@
   <script>
     (() => {
       const destination = new URL("https://safebooru.donmai.us/posts/random");
-      destination.searchParams.set("tags", "umamusume rating:general");
+destination.searchParams.set("tags", "umamusume rating:general");
       destination.searchParams.set(
         "_",
         crypto.getRandomValues(new Uint32Array(1))[0]
